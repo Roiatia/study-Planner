@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Menegment Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header class="topbar">
+    <div class="brand">
+        <div class="logo">
+        <div class="brand-name">
+            <div class="title">Study Buddy</div>
+            <div class="subtitle">Time Management Tool</div>
+            </div>
+    </div>
+        
+        <nav class="nav">
+            <button class="nav-btn active"  data-view="dashboard"> Dashboard</button>
+            <button class="nav-btn" data-view="tasks" >Tasks</button>
+            <button class="nav-btn" data-view="calendar">Calendar</button>
+            <button class="nav-btn" data-view="settings">Settings</button>
+        </nav>
+    </div>
+</header>
+
+
+<main class="container">
+    <section class="view" id="dashboard-view">
+        <h1>Dashboard</h1>
+        <p>Welcome to your dashboard! Here you can see an overview of your tasks and schedule.</p>
+        <div class="grid">
+            <div class="card">
+                <h2>Next Task</h2>
+                <p class="muted">this will show the next upcoming task</p>
+                <button class="btn">Add Task</button>
+            </div>
+
+            <div class="card">
+                <h2>Today's Schedule</h2>
+                <p class="muted">this will show today's schedule</p>
+                <button class="btn">View Calendar</button>
+            </div>
+
+            <div class="card">
+                <h2>statistics</h2>
+                <p class="muted">this will show statistics about your progress</p>
+                <button class="btn">View Statistics</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar View -->
+    <section class="view" id="tasks-view">
+        <div class="view-header">
+            <h1>Calender</h1>
+            <div class="actions">
+                <button class="btn">Add Task</button>
+            </div>
+            </div>
+
+        <div class="card">
+            <p class="muted">this will show the calendar view</p>
+            <div class="placeholder" id="calender-root">
+                <div class="placeholder-inner">
+                    <div class="placeholder-title">Calender placeholder</div>
+                    <div class="placeholder-subtitle">full calender will be added</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Tasks -->
+    <section class="view" id="task-view">
+        <div class="view-header">
+            <h1>Tasks</h1>
+            <div class="actions">
+                <button class="btn">Add Task</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <p class="muted">this will show the tasks view</p>
+            <div class="placeholder" id="tasks-root">
+                <div class="placeholder-inner">
+                    <div class="placeholder-title">Tasks placeholder</div>
+                    <div class="placeholder-subtitle">task list will be added</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Settings View -->
+    <section class="view hidden" id="settings-view">
+            <h1>Settings</h1>
+        <div class="card">
+            <p class="muted"> save in local storage</p>
+            <div class="actions">
+                <button class="btn" id="btn-saave-export"> save and export></button>
+                <button class="btn" id="reset-btn">Reset Data</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>View</h2>
+            <p class="muted"> adjust view settings</p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <span class="muted">© 2026 Study Buddy. All rights reserved.</span>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
