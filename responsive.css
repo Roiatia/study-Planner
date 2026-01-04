@@ -1,0 +1,15 @@
+@media (max-width: 900px){
+    .grid{ grid-template-columns: 1fr; }
+    .nav{ flex-wrap:wrap; justify-content:flex-end; }
+}
+
+
+@media (max-width: 520px){
+    .topbar{ padding:12px 12px; }
+    .container{ padding: 0 12px 22px; }
+    .nav-btn{ padding:9px 10px; border-radius:10px; }
+    .logo{ width:36px; height:36px; border-radius:11px; }
+    .btn{ width:100%; } /* כפתורים יורדים לשורה מלאה */
+    .view-header{ flex-direction:column; align-items:flex-start; }
+    .list-item{ flex-direction:column; align-items:stretch; }
+}
